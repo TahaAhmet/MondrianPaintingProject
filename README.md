@@ -1,6 +1,6 @@
 # 🎨 Mondrian Painting Project
 
-This project is based on an artwork generated with Mondriaan Meets CSS Grid(https://mondriaanmeetscssgrid.netlify.app/).
+This project is based on an artwork generated with Mondriaan Meets CSS Grid (https://mondriaanmeetscssgrid.netlify.app/).
 I first used the site to create a Mondrian-style painting, and then recreated that artwork entirely by myself using HTML, CSS Grid, and Flexbox.
 The goal was to practice modern CSS layout techniques while reproducing the geometric abstraction style of Dutch painter Piet Mondrian.
 
@@ -19,7 +19,7 @@ The goal was to practice modern CSS layout techniques while reproducing the geom
 
 1. Clone or download this repository:
    ```bash
-   git clone <repo-link>
+   git clone https://github.com/TahaAhmet/MondrianPaintingProject.git
    ```
 2. Open the project folder.  
 3. Launch the `index.html` file in any modern web browser.  
